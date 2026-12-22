@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Çeviri Denetimi ve Düzeltme Yapılması</title>
+<meta name="author" content="Serdar Bayar">
+<meta name="description" content="İngilizce belgeyle Türkçe çevirisini yan yana koyan, eksik, fazla ve tekrar eden cümleleri gösteren ücretsiz Windows programı.">
+<link rel="icon" href="simge.png">
+<style>
+:root{color-scheme:light;--lacivert:#1f3a5f;--koyu:#14283f;--yazi:#17212e;--soluk:#4d5a6b;--cizgi:#d5dce5;--eksik:#f5c6c4;--fazla:#c9dcf7;--tekrar:#e3d1f5;--dugme:#ffd35c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--yazi);font:17px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+.ic{max-width:1160px;margin:auto;padding-inline:max(5vw,18px)}
+header{background:var(--lacivert);color:#fff;padding-top:22px}
+nav{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center;font-size:16px}
+nav b{display:flex;gap:10px;align-items:center;margin-right:auto}
+nav img{width:32px;height:32px}
+nav a{color:#dbe6f4;padding:8px 0}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.08;margin:clamp(34px,5vw,60px) 0 16px;max-width:17em;letter-spacing:-.015em;text-wrap:balance}
+header p{max-width:38em;margin:0 0 26px;color:#dbe6f4;font-size:19px}
+.indir{display:inline-block;background:var(--dugme);color:#1b2430;font-weight:700;font-size:19px;padding:14px 26px;border-radius:8px;text-decoration:none}
+.indir:hover{background:#ffde85}
+.kunye{display:block;margin:12px 0 0;font-size:15px;color:#c3d2e5}
+a:focus-visible,summary:focus-visible{outline:3px solid #ff9b3d;outline-offset:3px;border-radius:4px}
+.ekran{margin:clamp(30px,4vw,48px) 0 0;padding-bottom:clamp(30px,4vw,56px);background:linear-gradient(var(--lacivert) 55%,#fff 55%)}
+.ekran img{display:block;width:100%;height:auto;border-radius:9px;box-shadow:0 18px 50px #0b1a2c59}
+.ekran figcaption{font-size:15px;color:var(--soluk);margin-top:14px}
+section{padding-block:clamp(34px,5vw,64px)}
+h2{font-size:clamp(26px,3.2vw,36px);line-height:1.15;margin:0 0 22px;letter-spacing:-.01em}
+h3{font-size:19px;margin:0 0 6px}
+p{margin:0 0 14px}
+.renk{display:grid;gap:12px;margin:0}
+.renk div{display:grid;grid-template-columns:9.5em 1fr;gap:4px 22px;align-items:baseline}
+.renk dt{font-weight:700;padding:7px 14px;border-radius:4px}
+.renk dd{margin:0}
+.iki{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:34px 56px}
+.koyu{background:#eef2f7}
+ol{margin:0;padding-left:1.3em}li{margin-bottom:12px;padding-left:6px}
+code{font:15px Consolas,ui-monospace,monospace;overflow-wrap:anywhere}
+main a{color:#1d5aa6}
+details{border-top:1px solid var(--cizgi);padding:14px 0}
+details:last-of-type{border-bottom:1px solid var(--cizgi)}
+summary{cursor:pointer;font-weight:650;font-size:18px;padding:4px 0}
+details p{margin:10px 0 4px;max-width:46em}
+footer{background:var(--koyu);color:#c9d6e6;padding-block:34px;font-size:16px}
+footer a{color:#fff}
+@media(max-width:560px){.renk div{grid-template-columns:1fr}.renk dt{justify-self:start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="ic">
+    <nav><b><img src="simge.png" alt="">Çeviri Denetimi ve Düzeltme Yapılması</b><a href="#kurulum">Kurulum</a><a href="#ses">Doğal ses</a><a href="#sorular">Sorular</a></nav>
+    <h1>Çeviri Denetimi ve Düzeltme Yapılması</h1>
+    <p>Tamlık Denetimi programı, İngilizce belgeyle Türkçe çevirisini cümle cümle yan yana koyar; eksik, fazla ve tekrar eden cümleleri renkle gösterir. Belgeleriniz bilgisayarınızdan çıkmaz.</p>
+    <a class="indir" href="https://github.com/serbayar/tamlik-denetimi/releases/latest/download/TamlikDenetimi.exe">Programı indir</a>
+    <span class="kunye">Windows 10 ve 11 (64 bit), 23 MB, ücretsiz, kurulum gerektirmez<br>Geliştiren: Serdar Bayar, <a href="mailto:serdar.bayar@gmail.com" style="color:inherit">serdar.bayar@gmail.com</a></span>
+  </div>
+  <figure class="ekran" style="margin-inline:0"><div class="ic"><img src="ekran.png" width="1423" height="822" alt="Program penceresi: solda İngilizce, sağda Türkçe cümleler. Çevrilmemiş cümle kırmızı, fazla cümle mavi, tekrar eden cümle mor.">
+  <figcaption>Örnek belge: uydurma bir kahve makinesi kılavuzu. <a href="ornek/ornek-kaynak-en.docx" style="color:#1d5aa6">Kaynağı</a> ve <a href="ornek/ornek-ceviri-tr.docx" style="color:#1d5aa6">çeviriyi</a> indirip programı bunlarla deneyebilirsiniz.</figcaption></div></figure>
+</header>
+<main>
+  <section><div class="ic iki">
+    <div>
+      <h2>Renkler ne anlatır?</h2>
+      <dl class="renk">
+        <div><dt style="background:var(--eksik)">Çevrilmemiş</dt><dd>Kaynakta var, çeviride karşılığı bulunamadı.</dd></div>
+        <div><dt style="background:var(--fazla)">Fazlalık</dt><dd>Çeviride var, kaynakta yok.</dd></div>
+        <div><dt style="background:var(--tekrar)">Tekrar</dt><dd>Aynı cümle çeviriye iki kez girmiş.</dd></div>
+      </dl>
+      <p style="margin-top:20px">Bunlar birer uyarıdır. Son kararı siz verirsiniz.</p>
+    </div>
+    <div>
+      <h2>Düzeltmeyi aynı yerde yapın</h2>
+      <p>Türkçe cümleye çift tıklayıp düzeltin. Değişiklik, çevirinizin yanında açılan <b>revize</b> kopyasına yazılır; özgün Word dosyanız olduğu gibi kalır.</p>
+      <p>Cümleleri sesli dinleyebilir, görünümü yakınlaştırabilir ve bulguları Excel’e aktarabilirsiniz.</p>
+      <p>En iyi sonuç, madde numaralı belgelerde alınır: standartlar, şartnameler, kılavuzlar. Word ve PDF açılır; düzeltme için çevirinin Word olması gerekir.</p>
+    </div>
+  </div></section>
+  <section class="koyu" id="kurulum"><div class="ic iki">
+    <div>
+      <h2>Kurulum</h2>
+      <ol>
+        <li><a href="https://github.com/serbayar/tamlik-denetimi/releases/latest/download/TamlikDenetimi.exe">TamlikDenetimi.exe</a> dosyasını indirin ve çift tıklayın.</li>
+        <li>İngilizce kaynağı ve Türkçe çeviriyi seçin.</li>
+        <li><b>Denetle</b>’ye basın. Uzun belgelerde de sonuç genellikle bir dakikadan kısa sürede gelir.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>Windows uyarı gösterirse</h3>
+      <p>Program ücretli bir yayıncı sertifikasıyla imzalanmadı. Bu yüzden Windows ilk açılışta “Windows kişisel bilgisayarınızı korudu” diyebilir.</p>
+      <p>Dosyayı bu sayfadan indirdiyseniz <b>Ek bilgi</b> ve ardından <b>Yine de çalıştır</b>’ı seçebilirsiniz. Emin olmak için dosyanın SHA-256 özetini <a href="https://github.com/serbayar/tamlik-denetimi/releases/latest">sürüm sayfasındakiyle</a> karşılaştırın.</p>
+      <p>Kurum bilgisayarında engellenirse bilgi işlem biriminize danışın.</p>
+    </div>
+  </div></section>
+  <section id="ses"><div class="ic iki">
+    <div>
+      <h2>Doğal ses isteğe bağlı</h2>
+      <p>Program, cümleleri Windows’un kendi sesiyle okur. Daha akıcı Türkçe ve İngilizce kadın sesi için programı açıp <b>Doğal sesi indir</b>’e basın.</p>
+      <p>752 MB indirilir, kurulunca 1,3 GB yer kaplar. İndirme yarıda kalırsa kaldığı yerden sürer.</p>
+    </div>
+    <div>
+      <h3>Program internete çıkamıyorsa</h3>
+      <p><a href="https://github.com/serbayar/tamlik-denetimi/releases/download/v1.0/ses-paketi.zip">Ses paketini</a> tarayıcınızla indirin, sonra programda <b>İndirilmiş dosyadan kur</b>’u seçin.</p>
+      <h3 style="margin-top:22px">Ses nerede üretilir?</h3>
+      <p>Bilgisayarınızda. Metin hiçbir sunucuya gönderilmez, ekran kartı gerekmez. Okuma sırasında yaklaşık 1,3 GB bellek kullanılır.</p>
+    </div>
+  </div></section>
+  <section class="koyu" id="sorular"><div class="ic">
+    <h2>Sorular</h2>
+    <details open><summary>Belgelerim bir yere yükleniyor mu?</summary><p>Hayır. Karşılaştırma ve seslendirme bilgisayarınızda yapılır. Program internete yalnızca siz doğal ses paketini indirirken çıkar.</p></details>
+    <details><summary>Word kurulu olmalı mı?</summary><p>Hayır. Program .docx ve .pdf dosyalarını kendisi okur. Taranmış, yani yalnızca resimden oluşan PDF’ler okunamaz.</p></details>
+    <details><summary>Renklendirilmeyen her cümle doğru mu çevrilmiş demek?</summary><p>Hayır. Program cümlenin karşılığı olup olmadığına bakar, çevirinin anlamca doğruluğunu denetlemez. Çok kısa cümleler de renklendirilmeden yalnızca karşısı boş gösterilebilir.</p></details>
+    <details><summary>Nasıl kaldırırım?</summary><p>TamlikDenetimi.exe dosyasını silin. Ayarlar ve ses paketi için <code>%LOCALAPPDATA%\TamlikDenetimi</code> klasörünü de silin.</p></details>
+    <details><summary>Lisansı nedir?</summary><p>Program ücretsizdir; hakları Serdar Bayar’a aittir. Ses modelleri Kyutai Pocket TTS ve Pocket TTS Turkish projelerinindir (CC BY 4.0). Ayrıntılar <a href="https://github.com/serbayar/tamlik-denetimi/blob/main/UCUNCU_TARAF.md">üçüncü taraf bileşenler</a> sayfasındadır.</p></details>
+  </div></section>
+</main>
+<footer><div class="ic"><p><b>Programı geliştiren:</b> Serdar Bayar, <a href="mailto:serdar.bayar@gmail.com">serdar.bayar@gmail.com</a></p>Tamlık Denetimi bağımsız bir çalışmadır; herhangi bir standart kuruluşunun resmî ürünü değildir. <a href="https://github.com/serbayar/tamlik-denetimi/issues">Sorun bildirin</a></div></footer>
+</body>
+</html>
