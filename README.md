@@ -11,6 +11,8 @@ fazla ve tekrar eden cümleleri gösteren Windows programı.
 
 - Word (.docx) ve PDF okur. Word kurulu olması gerekmez.
 - Düzeltmeler çevirinin yanındaki "- revize" kopyasına yazılır, özgün belge değişmez.
+- Gözden geçirilecek sözcükler sarıya boyanır; boya Word dosyasında da görünür.
+- Bul ve Değiştir (Ctrl+H) bir terimi bütün çeviride tek seferde değiştirir.
 - Her şey bilgisayarda çalışır. İnternet yalnızca isteğe bağlı doğal ses paketini indirmek için kullanılır.
 - İsteğe bağlı: exe'nin yanına `teknik_sozluk.json` (`{"ingilizce terim": "türkçe karşılık"}`) konursa cümle eşleştirmesinde kullanılır.
 
